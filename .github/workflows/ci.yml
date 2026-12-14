@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes
+        run: |
+          chmod +x bin/ara436
+          ./bin/ara436 --version
+          ./bin/ara436 demo
+          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara436 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
