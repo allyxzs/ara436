@@ -1,0 +1,4 @@
+*.py linguist-language=Python
+bin/ara436 linguist-language=Python
+*.md linguist-documentation
+assets/* linguist-generated
