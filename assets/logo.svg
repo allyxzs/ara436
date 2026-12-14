@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120">
+  <rect width="240" height="120" rx="10" fill="#20262a"/>
+  <rect x="14" y="52" width="212" height="26" rx="13" fill="#8a5426"/>
+  <rect x="14" y="52" width="212" height="9" rx="4" fill="#d99a5b"/>
+  <rect x="58" y="46" width="13" height="38" rx="3" fill="#a8843f"/>
+  <rect x="168" y="46" width="13" height="38" rx="3" fill="#a8843f"/>
+  <circle cx="64" cy="53" r="2.4" fill="#e8e2d2"/><circle cx="64" cy="77" r="2.4" fill="#e8e2d2"/>
+  <circle cx="174" cy="53" r="2.4" fill="#e8e2d2"/><circle cx="174" cy="77" r="2.4" fill="#e8e2d2"/>
+  <rect x="114" y="34" width="12" height="20" fill="#6b5636"/>
+  <circle cx="120" cy="30" r="20" fill="none" stroke="#c1553b" stroke-width="6"/>
+  <path d="M120 12v36M104 21l32 18M136 21l-32 18" stroke="#c1553b" stroke-width="4"/>
+  <circle cx="120" cy="30" r="5" fill="#6b5636"/>
+  <path d="M96 86q7 11 0 15q-7-4 0-15" fill="#4fa3c4"/>
+  <ellipse cx="96" cy="106" rx="17" ry="4" fill="#4fa3c4" opacity="0.45"/>
+  <text x="120" y="114" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#f0d98c">ARA 436</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="372" viewBox="0 0 820 372">
+<rect width="820" height="372" fill="#20262a"/>
+<rect x="14" y="14" width="792" height="66" rx="6" fill="#3a2f1c" stroke="#c9a227" stroke-width="2"/>
+<text x="34" y="44" font-family="Georgia,serif" font-size="24" fill="#f0d98c">ARA 436 — Encanamento</text>
+<text x="34" y="68" font-family="monospace" font-size="14" fill="#d8c690">O pipeline, sem vazamento · pressão 68/100 · conceito C · 14 vazamentos</text>
+<text x="34" y="118" font-family="monospace" font-size="15" fill="#e8e2d2">ci.yml — CI</text>
+<rect x="34" y="128" width="520" height="22" rx="11" fill="#14181b" stroke="#6b5636"/>
+<rect x="34" y="128" width="499" height="22" rx="11" fill="#3fae8a"/>
+<rect x="150" y="124" width="10" height="30" fill="#8a6d3b"/>
+<rect x="300" y="124" width="10" height="30" fill="#8a6d3b"/>
+<rect x="450" y="124" width="10" height="30" fill="#8a6d3b"/>
+<text x="570" y="145" font-family="monospace" font-size="15" fill="#e8e2d2">96/100 ESTANQUE</text>
+<path d="M60 158 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<text x="34" y="192" font-family="monospace" font-size="15" fill="#e8e2d2">deploy.yml — Deploy</text>
+<rect x="34" y="202" width="520" height="22" rx="11" fill="#14181b" stroke="#6b5636"/>
+<rect x="34" y="202" width="218" height="22" rx="11" fill="#c1553b"/>
+<rect x="150" y="198" width="10" height="30" fill="#8a6d3b"/>
+<rect x="300" y="198" width="10" height="30" fill="#8a6d3b"/>
+<rect x="450" y="198" width="10" height="30" fill="#8a6d3b"/>
+<text x="570" y="219" font-family="monospace" font-size="15" fill="#e8e2d2">42/100 VAZANDO</text>
+<path d="M60 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M102 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M144 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M186 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M228 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M270 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M312 232 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<text x="34" y="266" font-family="monospace" font-size="15" fill="#e8e2d2">legado.yml — Legado</text>
+<rect x="34" y="276" width="520" height="22" rx="11" fill="#14181b" stroke="#6b5636"/>
+<rect x="34" y="276" width="348" height="22" rx="11" fill="#c9a227"/>
+<rect x="150" y="272" width="10" height="30" fill="#8a6d3b"/>
+<rect x="300" y="272" width="10" height="30" fill="#8a6d3b"/>
+<rect x="450" y="272" width="10" height="30" fill="#8a6d3b"/>
+<text x="570" y="293" font-family="monospace" font-size="15" fill="#e8e2d2">67/100 SUANDO</text>
+<path d="M60 306 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M102 306 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M144 306 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M186 306 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M228 306 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+<path d="M270 306 q6 10 0 14 q-6 -4 0 -14" fill="#4fa3c4"/>
+</svg>
